@@ -1,3 +1,12 @@
+---
+# A Quick Update
+
+I've been having some issues with my right kidney, and the cause is still unknown. In the coming weeks I'll be spending more time on hospital visits and rest, so I may be only partially available for patch reviews.
+
+That said, I'll still make sure all automated services keep running normally. If you have any questions, feel free to DM me at any time :)
+
+---
+
 I am currently one of the maintainers of [LLVM](https://github.com/llvm/llvm-project).
 
 **About my ID**: dtcx (my elementary school's abbreviation) + zyw (my name)
